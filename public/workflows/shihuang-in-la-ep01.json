@@ -1,0 +1,1510 @@
+{
+  "id": "4390992a-2716-5763-ac25-e3c25886646b",
+  "title": "始皇在洛杉矶 第1集 落地",
+  "nodes": [
+    {
+      "id": "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+      "type": "Image",
+      "title": "角色定妆 · 韦正（阿正）",
+      "x": 0,
+      "y": 0,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "80a79784-7232-5712-a3f7-efc1754b4bd1",
+      "type": "Image",
+      "title": "角色定妆 · 秦始皇（前世）",
+      "x": 0,
+      "y": 420,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：与韦正同一张脸但更成熟约49岁，短须，神情威严，黑色玄衣纁裳冕服，十二旒冕冠，腰佩长剑。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "5849f41f-7256-53fd-afae-5800b0c7195d",
+      "type": "Image",
+      "title": "角色定妆 · 丽妃（前世）",
+      "x": 0,
+      "y": 840,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：绝美古典东方女子，原创形象，清冷仙气，月白与雪白层叠宫装，高髻金步摇，眉心朱砂花钿，眼尾一点朱红。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "e9e28cd7-77a3-557b-9f96-4e6803e72610",
+      "type": "Image",
+      "title": "角色定妆 · 小狐仙（白狐）",
+      "x": 0,
+      "y": 1260,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：雪白小狐狸，一条蓬松大尾巴，琥珀色眼睛，眼尾一点朱红。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "3b525e57-d53a-5d3c-9a0a-a736c1803dfe",
+      "type": "Image",
+      "title": "角色定妆 · Officer Lily Hu（狐仙化身）",
+      "x": 0,
+      "y": 1680,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：约25岁华裔女海关官员，深蓝色制服，胸牌写着L. HU，乌黑低马尾，五官精致，清冷绝美，眼尾一点朱红痣。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "a7c16aa2-36e2-5e69-8077-97c95a24b49b",
+      "type": "Image",
+      "title": "角色定妆 · 刘霆邦 Brandon（刘邦转世）",
+      "x": 0,
+      "y": 2100,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：21岁中国男青年富二代，白皙精致，打理整齐的背头，墨镜，米色名牌休闲西装配黑色高领毛衣，金色腕表，嘴角傲慢冷笑。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "9bc9fe55-9a16-5ab6-8ceb-df0ea87c7273",
+      "type": "Image",
+      "title": "角色定妆 · 老K（保镖）",
+      "x": 0,
+      "y": 2520,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：40岁华人保镖，光头，黑西装，耳麦，面无表情，体格魁梧。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "7b22d808-ea54-51b7-b175-9b56ee369096",
+      "type": "Image",
+      "title": "角色定妆 · Officer Miller",
+      "x": 0,
+      "y": 2940,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：50岁白人男性海关官员，灰白寸头，深蓝制服，表情严肃。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "b4f5b639-792e-552b-b5eb-27fecb56cb1d",
+      "type": "Image",
+      "title": "角色定妆 · 阿妈",
+      "x": 0,
+      "y": 3360,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：45岁广西农村妇女，晒黑的皮肤，花布衬衫，头发挽起，朴实慈祥。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "cef893e6-44c9-5243-98df-d9ada9c16867",
+      "type": "Image",
+      "title": "角色定妆 · 阿爸",
+      "x": 0,
+      "y": 3780,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "角色定妆照，白色背景，全身正面站姿加半身特写，同一人物：48岁广西农村男人，黝黑精瘦，旧军绿外套，憨厚少言。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "5fde8fe0-fad0-59a9-b12c-02013a256f86"
+    },
+    {
+      "id": "5f9ad1a4-a322-597f-9fef-9aa6d475d3b0",
+      "type": "Image",
+      "title": "镜01 关键帧",
+      "x": 700,
+      "y": 0,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "公元前210年，夜，雷雨中的沙丘行宫，黑色秦军旌旗在狂风中翻卷，宫殿窗内烛火摇曳，远处闪电照亮连绵营帐，暗金与玄黑色调，史诗感。景别：大远景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "edb5648e-3775-5e53-b1d7-aad3a97de217",
+      "type": "Video",
+      "title": "镜01 · 10s · 大远景",
+      "x": 1200,
+      "y": 0,
+      "status": "idle",
+      "parentIds": [
+        "5f9ad1a4-a322-597f-9fef-9aa6d475d3b0"
+      ],
+      "prompt": "镜头从高空缓慢推向宫殿大门，旌旗猎猎翻动，闪电劈下，雨丝斜飞。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "8ee98888-7c1b-54a2-81da-771f13962ce9",
+      "type": "Image",
+      "title": "镜02 关键帧",
+      "x": 700,
+      "y": 420,
+      "status": "idle",
+      "parentIds": [
+        "80a79784-7232-5712-a3f7-efc1754b4bd1"
+      ],
+      "prompt": "昏暗寝殿，秦始皇半卧病榻，冕冠歪斜，旒珠散落枕边，嘴角带血，手中紧握一枚黑玉玄鸟坠，烛光从侧面打来。人物设定（与参考图保持一致）——秦始皇（前世）：与韦正同一张脸但更成熟约49岁，短须，神情威严，黑色玄衣纁裳冕服，十二旒冕冠，腰佩长剑。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "75d314be-2271-5d54-9f74-c79b23539c8b",
+      "type": "Video",
+      "title": "镜02 · 10s · 中景",
+      "x": 1200,
+      "y": 420,
+      "status": "idle",
+      "parentIds": [
+        "8ee98888-7c1b-54a2-81da-771f13962ce9"
+      ],
+      "prompt": "秦始皇吃力地抬起握着玉坠的手，目光望向殿外，胸口剧烈起伏，镜头缓慢推近。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "7295a445-ad6f-504c-9b1f-c12de45eab6c",
+      "type": "Image",
+      "title": "镜03 关键帧",
+      "x": 700,
+      "y": 840,
+      "status": "idle",
+      "parentIds": [
+        "5849f41f-7256-53fd-afae-5800b0c7195d",
+        "80a79784-7232-5712-a3f7-efc1754b4bd1"
+      ],
+      "prompt": "丽妃跪在病榻前，泪流满面，一手握住秦始皇的手，一手抚向自己的脸，脸上开始浮起金色光丝。人物设定（与参考图保持一致）——丽妃（前世）：绝美古典东方女子，原创形象，清冷仙气，月白与雪白层叠宫装，高髻金步摇，眉心朱砂花钿，眼尾一点朱红；秦始皇（前世）：与韦正同一张脸但更成熟约49岁，短须，神情威严，黑色玄衣纁裳冕服，十二旒冕冠，腰佩长剑。景别：近景→特写。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "947bb454-f935-553a-b222-23642ea4037c",
+      "type": "Video",
+      "title": "镜03 · 10s · 近景→特写",
+      "x": 1200,
+      "y": 840,
+      "status": "idle",
+      "parentIds": [
+        "7295a445-ad6f-504c-9b1f-c12de45eab6c"
+      ],
+      "prompt": "丽妃脸上的金色光丝如流沙般飘起，汇入秦始皇手中的黑玉坠，玉坠逐渐亮起，她的面容在光中变得模糊，泪珠滑落。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "a50dc0dc-2e78-53ed-82e7-17042c988c43",
+      "type": "Image",
+      "title": "镜04 关键帧",
+      "x": 700,
+      "y": 1260,
+      "status": "idle",
+      "parentIds": [
+        "e9e28cd7-77a3-557b-9f96-4e6803e72610"
+      ],
+      "prompt": "宫装衣裙空落在地，化作光点消散，一只雪白小狐狸从衣裙中钻出，回头望向病榻。人物设定（与参考图保持一致）——小狐仙（白狐）：雪白小狐狸，一条蓬松大尾巴，琥珀色眼睛，眼尾一点朱红。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "575dbe52-253d-5642-ad0e-0677f450987f",
+      "type": "Video",
+      "title": "镜04 · 5s · 中景",
+      "x": 1200,
+      "y": 1260,
+      "status": "idle",
+      "parentIds": [
+        "a50dc0dc-2e78-53ed-82e7-17042c988c43"
+      ],
+      "prompt": "白狐从衣裙中钻出，回头凝望，眼尾朱红一闪，转身跃入殿外雨夜。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 5,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "5cdc694c-7553-5607-a330-515b613eae9f",
+      "type": "Image",
+      "title": "镜05 关键帧",
+      "x": 700,
+      "y": 1680,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "幽暗的地下皇陵，成千上万的兵马俑方阵一望无际，尘土弥漫，一束微光从顶部落下。景别：大全景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "56eefc6d-7a5e-5762-a7c6-e248995d0ac8",
+      "type": "Video",
+      "title": "镜05 · 10s · 大全景",
+      "x": 1200,
+      "y": 1680,
+      "status": "idle",
+      "parentIds": [
+        "5cdc694c-7553-5607-a330-515b613eae9f"
+      ],
+      "prompt": "镜头沿兵马俑方阵缓慢横移，一排排陶俑的眼睛依次亮起微弱金光，随后同时熄灭，画面渐黑，浮现片名。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "52e5fd7f-1bc4-536b-8eda-8a874142a022"
+    },
+    {
+      "id": "dd7f7c73-5c51-5eb3-b2a2-06665bfc837f",
+      "type": "Image",
+      "title": "镜06 关键帧",
+      "x": 700,
+      "y": 2100,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "2026年清晨，广西百色喀斯特山水，晨雾缭绕的青山，层层稻田，河边一座壮族村落，暖阳穿过薄雾。景别：航拍大远景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "e6b5b1fb-991a-5d85-9ac6-5fb71da3380e",
+      "type": "Video",
+      "title": "镜06 · 10s · 航拍大远景",
+      "x": 1200,
+      "y": 2100,
+      "status": "idle",
+      "parentIds": [
+        "dd7f7c73-5c51-5eb3-b2a2-06665bfc837f"
+      ],
+      "prompt": "无人机航拍缓慢前推越过稻田和河面，晨雾流动，鸟群掠过。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "ee7dbb45-a4a5-5f84-a230-56c00a384b19",
+      "type": "Image",
+      "title": "镜07 关键帧",
+      "x": 700,
+      "y": 2520,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+        "b4f5b639-792e-552b-b5eb-27fecb56cb1d",
+        "cef893e6-44c9-5243-98df-d9ada9c16867"
+      ],
+      "prompt": "村口大榕树下，阿妈踮脚把一枚红绳黑玉玄鸟坠挂到韦正脖子上，阿爸拎着鼓鼓的蛇皮袋站在一旁，晨光。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠；阿妈：45岁广西农村妇女，晒黑的皮肤，花布衬衫，头发挽起，朴实慈祥；阿爸：48岁广西农村男人，黝黑精瘦，旧军绿外套，憨厚少言。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "e9a0ff79-df5e-5af9-be76-37f6b407b17f",
+      "type": "Video",
+      "title": "镜07 · 10s · 中景",
+      "x": 1200,
+      "y": 2520,
+      "status": "idle",
+      "parentIds": [
+        "ee7dbb45-a4a5-5f84-a230-56c00a384b19"
+      ],
+      "prompt": "阿妈给儿子戴好玉坠，拍了拍他的胸口，韦正咧嘴笑，阿爸把蛇皮袋递给他。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "e2e26da0-d517-5167-b2fc-e37ae89d23da",
+      "type": "Image",
+      "title": "镜08 关键帧",
+      "x": 700,
+      "y": 2940,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "乡间公路上一辆旧大巴，韦正背着帆布包扛着蛇皮袋站在车门口回头挥手，晨光逆光。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：全景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "9f93f711-8c80-58f8-8f76-336154c02a10",
+      "type": "Video",
+      "title": "镜08 · 5s · 全景",
+      "x": 1200,
+      "y": 2940,
+      "status": "idle",
+      "parentIds": [
+        "e2e26da0-d517-5167-b2fc-e37ae89d23da"
+      ],
+      "prompt": "韦正回头用力挥手后上车，胸前玉坠在阳光下闪过一道微光，大巴缓缓驶离。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 5,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "35ecedba-7f7c-5744-8121-5af400c14dc9",
+      "type": "Image",
+      "title": "镜09 关键帧",
+      "x": 700,
+      "y": 3360,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "飞机经济舱靠窗座位，韦正靠着舷窗熟睡，窗外是云海，胸前玉坠隐隐发光。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：近景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "a0e35b1f-66c0-5a70-b01f-6b6b9b75b255",
+      "type": "Video",
+      "title": "镜09 · 10s · 近景",
+      "x": 1200,
+      "y": 3360,
+      "status": "idle",
+      "parentIds": [
+        "35ecedba-7f7c-5744-8121-5af400c14dc9"
+      ],
+      "prompt": "画面短暂闪回黑色宫殿中百官跪拜的模糊影像，韦正猛地惊醒坐直，喘气，转头看向邻座。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "0c19aa40-0bda-5060-beb7-ac73aa60b902"
+    },
+    {
+      "id": "96d21c4f-7614-5be9-accf-4ee8d5801f6b",
+      "type": "Image",
+      "title": "镜10 关键帧",
+      "x": 700,
+      "y": 3780,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "洛杉矶国际机场入境大厅，冷白灯光，人潮排成长队，悬挂的美国国旗，电子屏显示Welcome to the United States。景别：大全景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "5f2c10a6-80c8-5c11-a471-c99ebd53ea8c",
+      "type": "Video",
+      "title": "镜10 · 10s · 大全景",
+      "x": 1200,
+      "y": 3780,
+      "status": "idle",
+      "parentIds": [
+        "96d21c4f-7614-5be9-accf-4ee8d5801f6b"
+      ],
+      "prompt": "镜头从高处缓慢下摇，人群移动，行李车穿行。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "6d9211d1-b155-5324-b3ce-20f79a28f331",
+      "type": "Image",
+      "title": "镜11 关键帧",
+      "x": 700,
+      "y": 4200,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "入境排队人群中，韦正紧攥护照和I-20表格，嘴里念念有词练英语，神情紧张，身后一个时髦留学生在偷笑。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：中近景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "ae709681-9911-5fd9-8831-87ffd28a9569",
+      "type": "Video",
+      "title": "镜11 · 10s · 中近景",
+      "x": 1200,
+      "y": 4200,
+      "status": "idle",
+      "parentIds": [
+        "6d9211d1-b155-5324-b3ce-20f79a28f331"
+      ],
+      "prompt": "韦正小声反复练习，手心冒汗在裤子上擦了擦，身后的人捂嘴偷笑。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "3461c98d-f7f6-575e-a1ca-c94148ba8e8c",
+      "type": "Image",
+      "title": "镜12 关键帧",
+      "x": 700,
+      "y": 4620,
+      "status": "idle",
+      "parentIds": [
+        "a7c16aa2-36e2-5e69-8077-97c95a24b49b",
+        "9bc9fe55-9a16-5ab6-8ceb-df0ea87c7273"
+      ],
+      "prompt": "VIP快速通道，刘霆邦戴墨镜双手插兜走在前面，保镖老K拖着两只名牌行李箱跟在后面，排队的人投来目光。人物设定（与参考图保持一致）——刘霆邦 Brandon（刘邦转世）：21岁中国男青年富二代，白皙精致，打理整齐的背头，墨镜，米色名牌休闲西装配黑色高领毛衣，金色腕表，嘴角傲慢冷笑；老K（保镖）：40岁华人保镖，光头，黑西装，耳麦，面无表情，体格魁梧。景别：跟拍中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "9931637c-3eed-50f7-b65d-845fc53c86f6",
+      "type": "Video",
+      "title": "镜12 · 10s · 跟拍中景",
+      "x": 1200,
+      "y": 4620,
+      "status": "idle",
+      "parentIds": [
+        "3461c98d-f7f6-575e-a1ca-c94148ba8e8c"
+      ],
+      "prompt": "刘霆邦一路畅通走过，路过长队时侧头瞥向韦正，摘下半边墨镜冷笑。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "7ca7a054-0282-58b0-a541-ad056c529d9f",
+      "type": "Image",
+      "title": "镜13 关键帧",
+      "x": 700,
+      "y": 5040,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+        "7b22d808-ea54-51b7-b175-9b56ee369096"
+      ],
+      "prompt": "入境检查窗口，严肃的白人海关官员Miller隔着玻璃审视韦正，韦正站在窗口前局促不安。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠；Officer Miller：50岁白人男性海关官员，灰白寸头，深蓝制服，表情严肃。景别：正反打。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "f5238ebd-3bbd-5b5f-9350-58b5178236dd",
+      "type": "Video",
+      "title": "镜13 · 10s · 正反打",
+      "x": 1200,
+      "y": 5040,
+      "status": "idle",
+      "parentIds": [
+        "7ca7a054-0282-58b0-a541-ad056c529d9f"
+      ],
+      "prompt": "Miller抬眼盯着韦正发问，韦正手忙脚乱比划，越说越急。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "57fff294-8dfb-50bc-b5d2-70b758607fcb",
+      "type": "Image",
+      "title": "镜14 关键帧",
+      "x": 700,
+      "y": 5460,
+      "status": "idle",
+      "parentIds": [
+        "7b22d808-ea54-51b7-b175-9b56ee369096",
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "Miller皱眉翻看I-20表格，电脑屏幕上弹出红色提示TERMINATED，玻璃倒影里是韦正茫然的脸。人物设定（与参考图保持一致）——Officer Miller：50岁白人男性海关官员，灰白寸头，深蓝制服，表情严肃；韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：近景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "55bad95c-d3b7-5e37-b095-0ac3b949ff68",
+      "type": "Video",
+      "title": "镜14 · 10s · 近景",
+      "x": 1200,
+      "y": 5460,
+      "status": "idle",
+      "parentIds": [
+        "57fff294-8dfb-50bc-b5d2-70b758607fcb"
+      ],
+      "prompt": "Miller敲击键盘，屏幕红光映在他脸上，他抬头眯眼看韦正，韦正脸上的笑容一点点僵住。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "1b985c89-52d0-5cc0-ae9b-c57877f760f5",
+      "type": "Image",
+      "title": "镜15 关键帧",
+      "x": 700,
+      "y": 5880,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+        "7b22d808-ea54-51b7-b175-9b56ee369096"
+      ],
+      "prompt": "行李检查台，蛇皮袋被打开，里面是一包包真空包装的螺蛳粉和一袋白色粉末，戴手套的官员拿起粉末，一只缉毒犬冲着袋子狂吠。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠；Officer Miller：50岁白人男性海关官员，灰白寸头，深蓝制服，表情严肃。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "b6489945-e460-5470-88be-a352cafa5fda",
+      "type": "Video",
+      "title": "镜15 · 10s · 中景",
+      "x": 1200,
+      "y": 5880,
+      "status": "idle",
+      "parentIds": [
+        "1b985c89-52d0-5cc0-ae9b-c57877f760f5"
+      ],
+      "prompt": "官员举起白色粉末袋严肃盘问，韦正急得撕开一包螺蛳粉证明，酸笋汤料包被挤破。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "f7256896-4a49-5880-8596-cc8befa7362f",
+      "type": "Image",
+      "title": "镜16 关键帧",
+      "x": 700,
+      "y": 6300,
+      "status": "idle",
+      "parentIds": [],
+      "prompt": "机场检查区一排旅客和官员同时捂住鼻子后退，表情夸张，一只缉毒犬打了个大喷嚏。景别：全景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "0ea6cc3b-c074-594b-afd5-81c4eb9f1f80",
+      "type": "Video",
+      "title": "镜16 · 5s · 全景",
+      "x": 1200,
+      "y": 6300,
+      "status": "idle",
+      "parentIds": [
+        "f7256896-4a49-5880-8596-cc8befa7362f"
+      ],
+      "prompt": "众人同步捂鼻后退，缉毒犬打喷嚏后趴在地上用爪子捂鼻子，喜剧效果。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 5,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "0ac3d175-e072-53ff-9d0c-6292b8ec3077",
+      "type": "Image",
+      "title": "镜17 关键帧",
+      "x": 700,
+      "y": 6720,
+      "status": "idle",
+      "parentIds": [
+        "7b22d808-ea54-51b7-b175-9b56ee369096",
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "Miller用放大镜端详韦正胸前的黑玉玄鸟坠，玉坠纹路古朴，韦正下意识护住玉坠。人物设定（与参考图保持一致）——Officer Miller：50岁白人男性海关官员，灰白寸头，深蓝制服，表情严肃；韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：特写→中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "0be4b9f4-3ff4-5031-8444-975c69b752ae",
+      "type": "Video",
+      "title": "镜17 · 10s · 特写→中景",
+      "x": 1200,
+      "y": 6720,
+      "status": "idle",
+      "parentIds": [
+        "0ac3d175-e072-53ff-9d0c-6292b8ec3077"
+      ],
+      "prompt": "Miller放下放大镜，拿起对讲机呼叫，两名官员从后方快步走来，一左一右架住韦正。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "228d5f5d-c943-5a7d-9131-9600e063344d",
+      "type": "Image",
+      "title": "镜18 关键帧",
+      "x": 700,
+      "y": 7140,
+      "status": "idle",
+      "parentIds": [
+        "a7c16aa2-36e2-5e69-8077-97c95a24b49b",
+        "9bc9fe55-9a16-5ab6-8ceb-df0ea87c7273"
+      ],
+      "prompt": "出口通道，刘霆邦停下脚步回望检查区，盯着远处的玉坠，突然用手扶住额头，表情痛苦。人物设定（与参考图保持一致）——刘霆邦 Brandon（刘邦转世）：21岁中国男青年富二代，白皙精致，打理整齐的背头，墨镜，米色名牌休闲西装配黑色高领毛衣，金色腕表，嘴角傲慢冷笑；老K（保镖）：40岁华人保镖，光头，黑西装，耳麦，面无表情，体格魁梧。景别：近景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "0d27fcfc-08e8-5dbf-9a27-752ac3c735af",
+      "type": "Video",
+      "title": "镜18 · 10s · 近景",
+      "x": 1200,
+      "y": 7140,
+      "status": "idle",
+      "parentIds": [
+        "228d5f5d-c943-5a7d-9131-9600e063344d"
+      ],
+      "prompt": "刘霆邦头痛扶额，眼前闪过楚汉战场火光和咸阳宫的残影，他放下手，眼神变得阴冷，侧头对老K低语。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "0119cf41-8ee2-529a-8b18-021b61e2d2bb",
+      "type": "Image",
+      "title": "镜19 关键帧",
+      "x": 700,
+      "y": 7560,
+      "status": "idle",
+      "parentIds": [
+        "e9e28cd7-77a3-557b-9f96-4e6803e72610"
+      ],
+      "prompt": "机场行李转盘上方的金属横梁上，一只雪白小狐狸静静蹲着，琥珀色眼睛俯视下方的韦正，周围的人都看不见它。人物设定（与参考图保持一致）——小狐仙（白狐）：雪白小狐狸，一条蓬松大尾巴，琥珀色眼睛，眼尾一点朱红。景别：近景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "b5ffe41c-3f28-5f4b-bf52-baab67aabe06",
+      "type": "Video",
+      "title": "镜19 · 10s · 近景",
+      "x": 1200,
+      "y": 7560,
+      "status": "idle",
+      "parentIds": [
+        "0119cf41-8ee2-529a-8b18-021b61e2d2bb"
+      ],
+      "prompt": "白狐眼尾朱红一闪，纵身一跃，在半空中化作一团柔和白光。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "7803c94e-471a-50db-bbf0-0e70fca1518f",
+      "type": "Image",
+      "title": "镜20 关键帧",
+      "x": 700,
+      "y": 7980,
+      "status": "idle",
+      "parentIds": [
+        "3b525e57-d53a-5d3c-9a0a-a736c1803dfe"
+      ],
+      "prompt": "白光消散处，一位清冷绝美的华裔女海关官员从光中走出，整理制服袖口，胸牌L. HU，眼尾一点红痣。人物设定（与参考图保持一致）——Officer Lily Hu（狐仙化身）：约25岁华裔女海关官员，深蓝色制服，胸牌写着L. HU，乌黑低马尾，五官精致，清冷绝美，眼尾一点朱红痣。景别：跟拍中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "6996694d-da84-5c56-b921-c6d075ea1e28",
+      "type": "Video",
+      "title": "镜20 · 10s · 跟拍中景",
+      "x": 1200,
+      "y": 7980,
+      "status": "idle",
+      "parentIds": [
+        "7803c94e-471a-50db-bbf0-0e70fca1518f"
+      ],
+      "prompt": "她踩着利落的步子穿过人群走向检查台，低马尾轻晃，镜头慢动作跟拍，周围官员下意识让路。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "0c3c1788-0cf0-5fa9-9230-ca3f3dc72bb0",
+      "type": "Image",
+      "title": "镜21 关键帧",
+      "x": 700,
+      "y": 8400,
+      "status": "idle",
+      "parentIds": [
+        "3b525e57-d53a-5d3c-9a0a-a736c1803dfe",
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "女官员Lily Hu站到韦正面前，抬手示意押着他的官员松手，韦正抬头看她，愣住。人物设定（与参考图保持一致）——Officer Lily Hu（狐仙化身）：约25岁华裔女海关官员，深蓝色制服，胸牌写着L. HU，乌黑低马尾，五官精致，清冷绝美，眼尾一点朱红痣；韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：双人中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "ff3e59fe-368b-5e6c-9f45-ef1527e7bfea",
+      "type": "Video",
+      "title": "镜21 · 10s · 双人中景",
+      "x": 1200,
+      "y": 8400,
+      "status": "idle",
+      "parentIds": [
+        "0c3c1788-0cf0-5fa9-9230-ca3f3dc72bb0"
+      ],
+      "prompt": "Lily Hu对Miller点头后转向韦正，语气放柔，韦正呆呆地张着嘴。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "08bf122f-1736-502a-96f4-ad6b3a1a9c91",
+      "type": "Image",
+      "title": "镜22 关键帧",
+      "x": 700,
+      "y": 8820,
+      "status": "idle",
+      "parentIds": [
+        "3b525e57-d53a-5d3c-9a0a-a736c1803dfe",
+        "7b22d808-ea54-51b7-b175-9b56ee369096"
+      ],
+      "prompt": "Lily Hu拿起白色粉末袋轻嗅，另一手指尖轻触电脑屏幕，屏幕上的红色TERMINATED字样正在变化。人物设定（与参考图保持一致）——Officer Lily Hu（狐仙化身）：约25岁华裔女海关官员，深蓝色制服，胸牌写着L. HU，乌黑低马尾，五官精致，清冷绝美，眼尾一点朱红痣；Officer Miller：50岁白人男性海关官员，灰白寸头，深蓝制服，表情严肃。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "b24dd378-e7aa-51cc-b662-ac5ab33ecece",
+      "type": "Video",
+      "title": "镜22 · 10s · 中景",
+      "x": 1200,
+      "y": 8820,
+      "status": "idle",
+      "parentIds": [
+        "08bf122f-1736-502a-96f4-ad6b3a1a9c91"
+      ],
+      "prompt": "她指尖划过屏幕，一缕极淡的白光流过，红色提示变成绿色ACTIVE，Miller疑惑地揉了揉眼睛。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "8ab6b321-1ca1-589d-a27b-5b244dae25b3",
+      "type": "Image",
+      "title": "镜23 关键帧",
+      "x": 700,
+      "y": 9240,
+      "status": "idle",
+      "parentIds": [
+        "3b525e57-d53a-5d3c-9a0a-a736c1803dfe"
+      ],
+      "prompt": "Lily Hu的指尖托起韦正胸前的黑玉玄鸟坠，玉坠发出温润金光，映亮她的脸，她眼眶泛红。人物设定（与参考图保持一致）——Officer Lily Hu（狐仙化身）：约25岁华裔女海关官员，深蓝色制服，胸牌写着L. HU，乌黑低马尾，五官精致，清冷绝美，眼尾一点朱红痣。景别：特写。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "d4f91271-9782-572b-a9a4-518427993fc2",
+      "type": "Video",
+      "title": "镜23 · 10s · 特写",
+      "x": 1200,
+      "y": 9240,
+      "status": "idle",
+      "parentIds": [
+        "8ab6b321-1ca1-589d-a27b-5b244dae25b3"
+      ],
+      "prompt": "金光在她指尖流转，她眼中泪光闪动，强忍着垂下眼帘，声音轻颤。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "83578b38-741f-5cc2-b002-590bc9e08a03",
+      "type": "Image",
+      "title": "镜24 关键帧",
+      "x": 700,
+      "y": 9660,
+      "status": "idle",
+      "parentIds": [
+        "3b525e57-d53a-5d3c-9a0a-a736c1803dfe",
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "Lily Hu在护照上重重盖下ADMITTED印章，把护照递还给韦正，两人的手指短暂相碰。人物设定（与参考图保持一致）——Officer Lily Hu（狐仙化身）：约25岁华裔女海关官员，深蓝色制服，胸牌写着L. HU，乌黑低马尾，五官精致，清冷绝美，眼尾一点朱红痣；韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：双人近景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "3cc17fef-8208-5e35-aac5-338651c5d3c7",
+      "type": "Video",
+      "title": "镜24 · 10s · 双人近景",
+      "x": 1200,
+      "y": 9660,
+      "status": "idle",
+      "parentIds": [
+        "83578b38-741f-5cc2-b002-590bc9e08a03"
+      ],
+      "prompt": "她微微俯身靠近，低声说话后转身离开，韦正低头看护照又猛地抬头。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "e02d6ada-136d-5e15-b432-9db615828344",
+      "type": "Image",
+      "title": "镜25 关键帧",
+      "x": 700,
+      "y": 10080,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "韦正转身想道谢，身后的检查窗口已经空无一人，一根白色狐毛在灯光里缓缓飘落。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "ae6809e7-2f4a-5b81-8233-ee33fb8b915c",
+      "type": "Video",
+      "title": "镜25 · 5s · 中景",
+      "x": 1200,
+      "y": 10080,
+      "status": "idle",
+      "parentIds": [
+        "e02d6ada-136d-5e15-b432-9db615828344"
+      ],
+      "prompt": "白色狐毛慢慢飘落到韦正手心，他愣愣地看着。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 5,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "ee2a8d8c-3330-5f3c-8f04-bdae289c930f",
+      "type": "Image",
+      "title": "镜26 关键帧",
+      "x": 700,
+      "y": 10500,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+        "7b22d808-ea54-51b7-b175-9b56ee369096"
+      ],
+      "prompt": "韦正拦住正在收拾检查台的Miller询问，Miller一脸莫名其妙。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠；Officer Miller：50岁白人男性海关官员，灰白寸头，深蓝制服，表情严肃。景别：双人中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "5262a1e4-785a-58a5-9ede-6b4930b71ebd",
+      "type": "Video",
+      "title": "镜26 · 10s · 双人中景",
+      "x": 1200,
+      "y": 10500,
+      "status": "idle",
+      "parentIds": [
+        "ee2a8d8c-3330-5f3c-8f04-bdae289c930f"
+      ],
+      "prompt": "Miller摇头摊手，韦正慢慢回头看向空荡的窗口，后背一凉打了个寒颤。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "70e411c8-39ac-552e-acf4-e1d0f1f25255",
+      "type": "Image",
+      "title": "镜27 关键帧",
+      "x": 700,
+      "y": 10920,
+      "status": "idle",
+      "parentIds": [
+        "a7c16aa2-36e2-5e69-8077-97c95a24b49b",
+        "9bc9fe55-9a16-5ab6-8ceb-df0ea87c7273"
+      ],
+      "prompt": "机场出口玻璃门外，刘霆邦站在黑色劳斯莱斯旁摘下墨镜，看着韦正背着帆布包走出来，老K在旁低头汇报。人物设定（与参考图保持一致）——刘霆邦 Brandon（刘邦转世）：21岁中国男青年富二代，白皙精致，打理整齐的背头，墨镜，米色名牌休闲西装配黑色高领毛衣，金色腕表，嘴角傲慢冷笑；老K（保镖）：40岁华人保镖，光头，黑西装，耳麦，面无表情，体格魁梧。景别：近景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "233b516c-de0a-5a46-a728-95b436369390",
+      "type": "Video",
+      "title": "镜27 · 10s · 近景",
+      "x": 1200,
+      "y": 10920,
+      "status": "idle",
+      "parentIds": [
+        "70e411c8-39ac-552e-acf4-e1d0f1f25255"
+      ],
+      "prompt": "刘霆邦听完汇报，眯起眼睛，嘴角慢慢勾起一丝冷笑，戴回墨镜坐进车里。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0"
+    },
+    {
+      "id": "69951cc5-51f8-518d-b714-9070fac793a3",
+      "type": "Image",
+      "title": "镜28 关键帧",
+      "x": 700,
+      "y": 11340,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "夜晚机场外的雨中，霓虹橙光映在湿漉漉的路面上，韦正站在路边打电话，神情从期待变成惊恐。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "da1c438b-19f0-5946-b178-a255604c7a55"
+    },
+    {
+      "id": "cc814f70-01e4-5999-91f3-21507016f3ec",
+      "type": "Video",
+      "title": "镜28 · 10s · 中景",
+      "x": 1200,
+      "y": 11340,
+      "status": "idle",
+      "parentIds": [
+        "69951cc5-51f8-518d-b714-9070fac793a3"
+      ],
+      "prompt": "韦正对着手机越喊越大声，雨水打湿他的脸，他看着挂断的手机屏幕不敢相信。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "da1c438b-19f0-5946-b178-a255604c7a55"
+    },
+    {
+      "id": "b1a2a3be-3733-5ea5-9cca-1478bba6cd30",
+      "type": "Image",
+      "title": "镜29 关键帧",
+      "x": 700,
+      "y": 11760,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "韦正坐在雨中马路牙子上，打开旧钱包，里面只有寥寥几张美金，蛇皮袋放在脚边。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：全景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "da1c438b-19f0-5946-b178-a255604c7a55"
+    },
+    {
+      "id": "69e8a02d-daec-5139-8397-d91b4a0c6ba0",
+      "type": "Video",
+      "title": "镜29 · 10s · 全景",
+      "x": 1200,
+      "y": 11760,
+      "status": "idle",
+      "parentIds": [
+        "b1a2a3be-3733-5ea5-9cca-1478bba6cd30"
+      ],
+      "prompt": "一辆黑色劳斯莱斯疾驰而过，溅起一大片水花泼了韦正一身，车尾灯消失在雨幕中，他抹了一把脸。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "da1c438b-19f0-5946-b178-a255604c7a55"
+    },
+    {
+      "id": "a2ebaa1f-709d-5bda-a493-f9abd617fa75",
+      "type": "Image",
+      "title": "镜30 关键帧",
+      "x": 700,
+      "y": 12180,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "韦正手中被雨打湿的入境单背面，浮现一行娟秀的毛笔小楷：蒙特利公园 金龙酒家 招洗碗工 日结现金，旁边画着一只小狐狸。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：特写。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "da1c438b-19f0-5946-b178-a255604c7a55"
+    },
+    {
+      "id": "947d9073-1ab0-59c1-bea9-bcc8f5d18949",
+      "type": "Video",
+      "title": "镜30 · 10s · 特写",
+      "x": 1200,
+      "y": 12180,
+      "status": "idle",
+      "parentIds": [
+        "a2ebaa1f-709d-5bda-a493-f9abd617fa75"
+      ],
+      "prompt": "墨迹在雨水中慢慢显现，小狐狸图案好像眨了一下眼，镜头拉到韦正疑惑又燃起希望的脸。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "da1c438b-19f0-5946-b178-a255604c7a55"
+    },
+    {
+      "id": "3c53337e-db5c-55ee-b9ee-be3f7c7c6307",
+      "type": "Image",
+      "title": "镜31 关键帧",
+      "x": 700,
+      "y": 12600,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+        "e9e28cd7-77a3-557b-9f96-4e6803e72610"
+      ],
+      "prompt": "深夜街边公交站长椅，韦正裹着夹克冻得发抖，捧着一碗用便利店热水泡开的螺蛳粉，一只雪白小狐狸从灌木丛里探出头。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠；小狐仙（白狐）：雪白小狐狸，一条蓬松大尾巴，琥珀色眼睛，眼尾一点朱红。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    },
+    {
+      "id": "3296c8c2-1fc4-5fa6-bdc8-6fb48779ab18",
+      "type": "Video",
+      "title": "镜31 · 10s · 中景",
+      "x": 1200,
+      "y": 12600,
+      "status": "idle",
+      "parentIds": [
+        "3c53337e-db5c-55ee-b9ee-be3f7c7c6307"
+      ],
+      "prompt": "白狐小心翼翼走近，韦正发现它，笑着把粉往前递了递。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    },
+    {
+      "id": "267d5991-9902-5ff4-8f2c-00e6475671af",
+      "type": "Image",
+      "title": "镜32 关键帧",
+      "x": 700,
+      "y": 13020,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+        "e9e28cd7-77a3-557b-9f96-4e6803e72610"
+      ],
+      "prompt": "白狐低头吃粉，韦正伸手摸它的头，路灯暖光打在一人一狐身上。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠；小狐仙（白狐）：雪白小狐狸，一条蓬松大尾巴，琥珀色眼睛，眼尾一点朱红。景别：近景→特写。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    },
+    {
+      "id": "6906db56-9e43-55e3-9a5a-10b634dcdccc",
+      "type": "Video",
+      "title": "镜32 · 10s · 近景→特写",
+      "x": 1200,
+      "y": 13020,
+      "status": "idle",
+      "parentIds": [
+        "267d5991-9902-5ff4-8f2c-00e6475671af"
+      ],
+      "prompt": "韦正摸摸白狐的头咧嘴笑，镜头推到白狐的眼睛特写，眼尾朱红，琥珀色眼中泛起泪光。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    },
+    {
+      "id": "3374ebfb-43a9-5737-901d-94f201e9a066",
+      "type": "Image",
+      "title": "镜33 关键帧",
+      "x": 700,
+      "y": 13440,
+      "status": "idle",
+      "parentIds": [
+        "a7c16aa2-36e2-5e69-8077-97c95a24b49b"
+      ],
+      "prompt": "贝莱尔豪宅奢华卧室，落地窗外是洛杉矶夜景，刘霆邦从噩梦中惊醒坐起，满头冷汗。人物设定（与参考图保持一致）——刘霆邦 Brandon（刘邦转世）：21岁中国男青年富二代，白皙精致，打理整齐的背头，墨镜，米色名牌休闲西装配黑色高领毛衣，金色腕表，嘴角傲慢冷笑。景别：中景。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    },
+    {
+      "id": "4dcf8d8e-9ee6-54c4-a380-0f3beb10ab23",
+      "type": "Video",
+      "title": "镜33 · 10s · 中景",
+      "x": 1200,
+      "y": 13440,
+      "status": "idle",
+      "parentIds": [
+        "3374ebfb-43a9-5737-901d-94f201e9a066"
+      ],
+      "prompt": "画面闪过一个黑袍冕冠的帝王背影站在万军之前，刘霆邦喘息着，攥紧床单，喃喃自语。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    },
+    {
+      "id": "df71197b-185f-52b0-866f-b86fd52cd9ff",
+      "type": "Image",
+      "title": "镜34 关键帧",
+      "x": 700,
+      "y": 13860,
+      "status": "idle",
+      "parentIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8"
+      ],
+      "prompt": "韦正蜷在公交站长椅上睡着，白狐卧在他脚边，他胸前的黑玉玄鸟坠发出金光。人物设定（与参考图保持一致）——韦正（阿正）：20岁中国男青年，黝黑健康肤色，寸头，浓眉，眼神清亮带倔强，身形精瘦结实，穿洗旧的灰色夹克、白T恤、迷彩裤、黑色胶底布鞋，背褪色蓝色帆布包，脖子上红绳挂一枚黑玉玄鸟坠。景别：下穿镜头。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节。避免：画面变形、多余手指、脸部崩坏、文字乱码、水印、真人明星脸",
+      "model": "Banana Pro",
+      "imageModel": "gemini-pro",
+      "aspectRatio": "9:16",
+      "resolution": "Auto",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    },
+    {
+      "id": "3ffdcb53-7126-5992-8cb1-f32387ab3f47",
+      "type": "Video",
+      "title": "镜34 · 10s · 下穿镜头",
+      "x": 1200,
+      "y": 13860,
+      "status": "idle",
+      "parentIds": [
+        "df71197b-185f-52b0-866f-b86fd52cd9ff"
+      ],
+      "prompt": "镜头从玉坠向下穿过地面，穿过洛杉矶地下管线和岩层，坠入无尽黑暗，一个兵马俑的眼睛缓缓睁开，射出金光，黑场。人物外貌、服装与首帧保持一致，动作自然流畅，电影感运镜。竖屏9:16，电影感写实风格，浅景深，柔和电影级布光，35mm胶片质感，细腻肤色，高细节",
+      "model": "Kling",
+      "videoModel": "kling-v2-6",
+      "videoDuration": 10,
+      "generateAudio": false,
+      "aspectRatio": "9:16",
+      "resolution": "1080p",
+      "groupId": "b7982169-bb4b-51bf-b737-d2691af2a590"
+    }
+  ],
+  "groups": [
+    {
+      "id": "5fde8fe0-fad0-59a9-b12c-02013a256f86",
+      "nodeIds": [
+        "c5d9fb04-f9ba-5357-9f50-aaf9be9ca6a8",
+        "80a79784-7232-5712-a3f7-efc1754b4bd1",
+        "5849f41f-7256-53fd-afae-5800b0c7195d",
+        "e9e28cd7-77a3-557b-9f96-4e6803e72610",
+        "3b525e57-d53a-5d3c-9a0a-a736c1803dfe",
+        "a7c16aa2-36e2-5e69-8077-97c95a24b49b",
+        "9bc9fe55-9a16-5ab6-8ceb-df0ea87c7273",
+        "7b22d808-ea54-51b7-b175-9b56ee369096",
+        "b4f5b639-792e-552b-b5eb-27fecb56cb1d",
+        "cef893e6-44c9-5243-98df-d9ada9c16867"
+      ],
+      "label": "角色定妆（先生成并确认这一组）"
+    },
+    {
+      "id": "52e5fd7f-1bc4-536b-8eda-8a874142a022",
+      "nodeIds": [
+        "5f9ad1a4-a322-597f-9fef-9aa6d475d3b0",
+        "edb5648e-3775-5e53-b1d7-aad3a97de217",
+        "8ee98888-7c1b-54a2-81da-771f13962ce9",
+        "75d314be-2271-5d54-9f74-c79b23539c8b",
+        "7295a445-ad6f-504c-9b1f-c12de45eab6c",
+        "947bb454-f935-553a-b222-23642ea4037c",
+        "a50dc0dc-2e78-53ed-82e7-17042c988c43",
+        "575dbe52-253d-5642-ad0e-0677f450987f",
+        "5cdc694c-7553-5607-a330-515b613eae9f",
+        "56eefc6d-7a5e-5762-a7c6-e248995d0ac8"
+      ],
+      "label": "S1 冷开场·沙丘行宫（公元前210年）"
+    },
+    {
+      "id": "0c19aa40-0bda-5060-beb7-ac73aa60b902",
+      "nodeIds": [
+        "dd7f7c73-5c51-5eb3-b2a2-06665bfc837f",
+        "e6b5b1fb-991a-5d85-9ac6-5fb71da3380e",
+        "ee7dbb45-a4a5-5f84-a230-56c00a384b19",
+        "e9a0ff79-df5e-5af9-be76-37f6b407b17f",
+        "e2e26da0-d517-5167-b2fc-e37ae89d23da",
+        "9f93f711-8c80-58f8-8f76-336154c02a10",
+        "35ecedba-7f7c-5744-8121-5af400c14dc9",
+        "a0e35b1f-66c0-5a70-b01f-6b6b9b75b255"
+      ],
+      "label": "S2 广西百色·村口（2026年）"
+    },
+    {
+      "id": "8d3a5a00-dcfc-568a-94fe-f9945cfc08a0",
+      "nodeIds": [
+        "96d21c4f-7614-5be9-accf-4ee8d5801f6b",
+        "5f2c10a6-80c8-5c11-a471-c99ebd53ea8c",
+        "6d9211d1-b155-5324-b3ce-20f79a28f331",
+        "ae709681-9911-5fd9-8831-87ffd28a9569",
+        "3461c98d-f7f6-575e-a1ca-c94148ba8e8c",
+        "9931637c-3eed-50f7-b65d-845fc53c86f6",
+        "7ca7a054-0282-58b0-a541-ad056c529d9f",
+        "f5238ebd-3bbd-5b5f-9350-58b5178236dd",
+        "57fff294-8dfb-50bc-b5d2-70b758607fcb",
+        "55bad95c-d3b7-5e37-b095-0ac3b949ff68",
+        "1b985c89-52d0-5cc0-ae9b-c57877f760f5",
+        "b6489945-e460-5470-88be-a352cafa5fda",
+        "f7256896-4a49-5880-8596-cc8befa7362f",
+        "0ea6cc3b-c074-594b-afd5-81c4eb9f1f80",
+        "0ac3d175-e072-53ff-9d0c-6292b8ec3077",
+        "0be4b9f4-3ff4-5031-8444-975c69b752ae",
+        "228d5f5d-c943-5a7d-9131-9600e063344d",
+        "0d27fcfc-08e8-5dbf-9a27-752ac3c735af",
+        "0119cf41-8ee2-529a-8b18-021b61e2d2bb",
+        "b5ffe41c-3f28-5f4b-bf52-baab67aabe06",
+        "7803c94e-471a-50db-bbf0-0e70fca1518f",
+        "6996694d-da84-5c56-b921-c6d075ea1e28",
+        "0c3c1788-0cf0-5fa9-9230-ca3f3dc72bb0",
+        "ff3e59fe-368b-5e6c-9f45-ef1527e7bfea",
+        "08bf122f-1736-502a-96f4-ad6b3a1a9c91",
+        "b24dd378-e7aa-51cc-b662-ac5ab33ecece",
+        "8ab6b321-1ca1-589d-a27b-5b244dae25b3",
+        "d4f91271-9782-572b-a9a4-518427993fc2",
+        "83578b38-741f-5cc2-b002-590bc9e08a03",
+        "3cc17fef-8208-5e35-aac5-338651c5d3c7",
+        "e02d6ada-136d-5e15-b432-9db615828344",
+        "ae6809e7-2f4a-5b81-8233-ee33fb8b915c",
+        "ee2a8d8c-3330-5f3c-8f04-bdae289c930f",
+        "5262a1e4-785a-58a5-9ede-6b4930b71ebd",
+        "70e411c8-39ac-552e-acf4-e1d0f1f25255",
+        "233b516c-de0a-5a46-a728-95b436369390"
+      ],
+      "label": "S3 洛杉矶国际机场·入境大厅"
+    },
+    {
+      "id": "da1c438b-19f0-5946-b178-a255604c7a55",
+      "nodeIds": [
+        "69951cc5-51f8-518d-b714-9070fac793a3",
+        "cc814f70-01e4-5999-91f3-21507016f3ec",
+        "b1a2a3be-3733-5ea5-9cca-1478bba6cd30",
+        "69e8a02d-daec-5139-8397-d91b4a0c6ba0",
+        "a2ebaa1f-709d-5bda-a493-f9abd617fa75",
+        "947d9073-1ab0-59c1-bea9-bcc8f5d18949"
+      ],
+      "label": "S4 机场外·雨夜"
+    },
+    {
+      "id": "b7982169-bb4b-51bf-b737-d2691af2a590",
+      "nodeIds": [
+        "3c53337e-db5c-55ee-b9ee-be3f7c7c6307",
+        "3296c8c2-1fc4-5fa6-bdc8-6fb48779ab18",
+        "267d5991-9902-5ff4-8f2c-00e6475671af",
+        "6906db56-9e43-55e3-9a5a-10b634dcdccc",
+        "3374ebfb-43a9-5737-901d-94f201e9a066",
+        "4dcf8d8e-9ee6-54c4-a380-0f3beb10ab23",
+        "df71197b-185f-52b0-866f-b86fd52cd9ff",
+        "3ffdcb53-7126-5992-8cb1-f32387ab3f47"
+      ],
+      "label": "S5 深夜公交站 / 刘家豪宅 / 尾钩"
+    }
+  ],
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "zoom": 0.5
+  },
+  "createdAt": "2026-11-15T00:15:21.661Z",
+  "updatedAt": "2026-11-15T00:15:21.661Z",
+  "coverUrl": ""
+}
